@@ -1,4 +1,4 @@
-### Print out all vanilla train stops with the specified name that have a train limit other than 1
+### Print out all vanilla train stops with a certain name that have a train limit other than 1
 
 Replace "depot" with whatever name you want to check. This command is useful if you are worried that some of your depots are configured incorrectly.
 
